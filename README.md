@@ -8,7 +8,7 @@ This page is for **invited testers**. The program itself is not open source.
 
 ## Download
 
-**[Get the latest test build](https://github.com/SaddesSack/RaceStrategist-Releases/releases/latest)**: under
+**[Get the latest test build](https://github.com/SaddesSack/RaceStrategist-releases/releases/latest)**: under
 *Assets*, download `RaceStrategist-<version>-TesterSetup.exe`.
 
 Each release lists what's new and the installer's SHA-256 checksum.
