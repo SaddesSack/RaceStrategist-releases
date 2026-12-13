@@ -13,6 +13,17 @@ This page is for **invited testers**. The program itself is not open source.
 
 Each release lists what's new and the installer's SHA-256 checksum.
 
+## Guides
+
+- **[Installation](docs/INSTALLATION.md)**: what you need, installing, updating and uninstalling, and what Race
+  Strategist does to your PC (CPU, memory, frame rate, network).
+- **[Setup and Configuration](docs/SETUP_AND_CONFIGURATION.md)**: everything to set up once: account, wheel buttons,
+  microphone and voice, VR panel, guided setup, events.
+- **[Usage](docs/USAGE.md)**: driving with the strategist: what to say, what it tells you, the pit menu, after the
+  race.
+
+The same guides are installed with the program (Start menu > Race Strategist > Race Strategist guides).
+
 ## Install
 
 1. Close iRacing.
